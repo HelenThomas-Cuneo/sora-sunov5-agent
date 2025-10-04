@@ -1,0 +1,25 @@
+{
+  "name": "sora-suno-agent",
+  "version": "1.0.0",
+  "description": "Automated Sora 2 + Suno v5 content creation agent with Zapier integration",
+  "main": "api/webhook.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'No build step required'",
+    "deploy": "vercel --prod"
+  },
+  "keywords": [
+    "sora",
+    "suno",
+    "automation",
+    "zapier",
+    "content-creation",
+    "youtube",
+    "ai-agent"
+  ],
+  "author": "Manus AI",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
